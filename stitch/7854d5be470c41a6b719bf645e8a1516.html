@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="tr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Sayaç App - Mobile</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "on-secondary": "#003825",
+                        "secondary-fixed-dim": "#66dca9",
+                        "inverse-primary": "#b71d3f",
+                        "surface-container": "#1e1e32",
+                        "primary-fixed-dim": "#ffb2b7",
+                        "outline": "#a9898a",
+                        "tertiary-fixed-dim": "#67dc9f",
+                        "on-error-container": "#ffdad6",
+                        "on-tertiary-fixed": "#002111",
+                        "on-surface-variant": "#e2bebf",
+                        "on-secondary-fixed-variant": "#005138",
+                        "surface-tint": "#ffb2b7",
+                        "on-error": "#690005",
+                        "surface-container-low": "#1a1a2e",
+                        "surface-container-high": "#28283d",
+                        "outline-variant": "#5a4042",
+                        "surface-container-highest": "#333348",
+                        "background": "#111125",
+                        "on-tertiary": "#003921",
+                        "surface-variant": "#333348",
+                        "inverse-surface": "#e2e0fc",
+                        "tertiary-fixed": "#84f9ba",
+                        "on-primary-fixed": "#40000e",
+                        "on-tertiary-container": "#00311c",
+                        "primary-fixed": "#ffdadb",
+                        "on-secondary-fixed": "#002114",
+                        "on-background": "#e2e0fc",
+                        "surface": "#111125",
+                        "on-surface": "#e2e0fc",
+                        "on-primary-fixed-variant": "#91002b",
+                        "secondary-container": "#22a476",
+                        "surface-dim": "#111125",
+                        "surface-bright": "#37374d",
+                        "secondary-fixed": "#84f8c4",
+                        "inverse-on-surface": "#2f2e43",
+                        "error-container": "#93000a",
+                        "secondary": "#66dca9",
+                        "primary": "#ffb2b7",
+                        "tertiary-container": "#25a46d",
+                        "primary-container": "#fc536d",
+                        "on-secondary-container": "#003120",
+                        "error": "#ffb4ab",
+                        "tertiary": "#67dc9f",
+                        "on-primary-container": "#5b0017",
+                        "surface-container-lowest": "#0c0c1f",
+                        "on-tertiary-fixed-variant": "#005232",
+                        "on-primary": "#67001c"
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    fontFamily: {
+                        "headline": ["Space Grotesk"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body min-h-screen flex flex-col items-center antialiased">
+<!-- Mobile Container (Max 360px for simulation) -->
+<div class="w-full max-w-[360px] flex-1 flex flex-col relative overflow-hidden bg-background mx-auto shadow-2xl">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full max-w-[360px] z-50 flex justify-between items-center px-6 py-4 bg-slate-950/60 backdrop-blur-xl">
+<h1 class="text-2xl font-bold font-headline text-rose-500 tracking-tight">Sayac-54634</h1>
+<div class="flex gap-4">
+<button class="text-slate-400 hover:bg-slate-900/50 hover:text-rose-400 transition-all active:scale-95 duration-200 p-2 rounded-full">
+<span class="material-symbols-outlined">settings</span>
+</button>
+<button class="text-slate-400 hover:bg-slate-900/50 hover:text-rose-400 transition-all active:scale-95 duration-200 p-2 rounded-full">
+<span class="material-symbols-outlined">history</span>
+</button>
+</div>
+</header>
+<!-- Main Content Area -->
+<main class="flex-1 flex flex-col justify-center items-center px-6 pt-24 pb-32">
+<!-- Counter Display (Hero) -->
+<div class="w-full flex flex-col items-center justify-center mb-12">
+<h2 class="text-label-sm font-label text-on-surface-variant uppercase tracking-widest mb-2">Güncel Değer</h2>
+<div class="font-headline font-bold text-[6rem] leading-none text-primary drop-shadow-[0_0_32px_rgba(233,69,96,0.2)]">
+                    15
+                </div>
+</div>
+<!-- Controls (Vertically Stacked) -->
+<div class="w-full flex flex-col gap-4 max-w-[280px]">
+<!-- Arttir Button (Primary) -->
+<button class="w-full bg-primary text-on-primary font-headline font-bold text-xl py-6 rounded-xl flex items-center justify-center gap-2 active:scale-95 transition-transform duration-150 shadow-[0_0_32px_rgba(233,69,96,0.1)] focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-4 focus:ring-offset-background">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">add</span>
+                    Artır
+                </button>
+<!-- Sifirla & Azalt Container -->
+<div class="flex gap-4 w-full">
+<!-- Azalt Button -->
+<button class="flex-1 bg-surface-container-high text-on-surface font-body font-medium py-4 rounded-xl flex items-center justify-center gap-2 active:scale-95 transition-transform duration-150 hover:bg-surface-container-highest">
+<span class="material-symbols-outlined">remove</span>
+                        Azalt
+                    </button>
+<!-- Sifirla Button -->
+<button class="flex-1 bg-surface-container-low text-on-surface-variant font-body font-medium py-4 rounded-xl flex items-center justify-center gap-2 active:scale-95 transition-transform duration-150 hover:bg-surface-container">
+<span class="material-symbols-outlined">refresh</span>
+                        Sıfırla
+                    </button>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 w-full max-w-[360px] z-50 flex justify-around items-center px-4 pb-6 pt-3 bg-slate-950/80 backdrop-blur-2xl rounded-t-2xl shadow-[0_-8px_32px_rgba(0,0,0,0.4)]">
+<!-- Active Tab: Sayaç -->
+<button class="flex flex-col items-center justify-center bg-rose-500/10 text-rose-500 rounded-xl px-5 py-2 active:scale-90 duration-150 hover:text-rose-400 transition-colors">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 1;">add_circle</span>
+<span class="font-label text-[11px] font-semibold uppercase tracking-widest">Sayac</span>
+</button>
+<!-- Inactive Tab: Geçmiş -->
+<button class="flex flex-col items-center justify-center text-slate-500 px-5 py-2 active:scale-90 duration-150 hover:text-rose-400 transition-colors">
+<span class="material-symbols-outlined mb-1">history</span>
+<span class="font-label text-[11px] font-semibold uppercase tracking-widest">Gecmis</span>
+</button>
+<!-- Inactive Tab: Ayarlar -->
+<button class="flex flex-col items-center justify-center text-slate-500 px-5 py-2 active:scale-90 duration-150 hover:text-rose-400 transition-colors">
+<span class="material-symbols-outlined mb-1">settings</span>
+<span class="font-label text-[11px] font-semibold uppercase tracking-widest">Ayarlar</span>
+</button>
+</nav>
+</div>
+</body></html>

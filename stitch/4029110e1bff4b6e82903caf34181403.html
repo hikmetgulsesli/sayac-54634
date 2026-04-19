@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="tr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Ana Sayaç Ekranı</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&amp;family=Inter:wght@300..700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-secondary": "#003825",
+                        "secondary-fixed-dim": "#66dca9",
+                        "inverse-primary": "#b71d3f",
+                        "surface-container": "#1e1e32",
+                        "primary-fixed-dim": "#ffb2b7",
+                        "outline": "#a9898a",
+                        "tertiary-fixed-dim": "#67dc9f",
+                        "on-error-container": "#ffdad6",
+                        "on-tertiary-fixed": "#002111",
+                        "on-surface-variant": "#e2bebf",
+                        "on-secondary-fixed-variant": "#005138",
+                        "surface-tint": "#ffb2b7",
+                        "on-error": "#690005",
+                        "surface-container-low": "#1a1a2e",
+                        "surface-container-high": "#28283d",
+                        "outline-variant": "#5a4042",
+                        "surface-container-highest": "#333348",
+                        "background": "#111125",
+                        "on-tertiary": "#003921",
+                        "surface-variant": "#333348",
+                        "inverse-surface": "#e2e0fc",
+                        "tertiary-fixed": "#84f9ba",
+                        "on-primary-fixed": "#40000e",
+                        "on-tertiary-container": "#00311c",
+                        "primary-fixed": "#ffdadb",
+                        "on-secondary-fixed": "#002114",
+                        "on-background": "#e2e0fc",
+                        "surface": "#111125",
+                        "on-surface": "#e2e0fc",
+                        "on-primary-fixed-variant": "#91002b",
+                        "secondary-container": "#22a476",
+                        "surface-dim": "#111125",
+                        "surface-bright": "#37374d",
+                        "secondary-fixed": "#84f8c4",
+                        "inverse-on-surface": "#2f2e43",
+                        "error-container": "#93000a",
+                        "secondary": "#66dca9",
+                        "primary": "#ffb2b7",
+                        "tertiary-container": "#25a46d",
+                        "primary-container": "#fc536d",
+                        "on-secondary-container": "#003120",
+                        "error": "#ffb4ab",
+                        "tertiary": "#67dc9f",
+                        "on-primary-container": "#5b0017",
+                        "surface-container-lowest": "#0c0c1f",
+                        "on-tertiary-fixed-variant": "#005232",
+                        "on-primary": "#67001c"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Space Grotesk", "sans-serif"],
+                        "body": ["Inter", "sans-serif"],
+                        "label": ["Inter", "sans-serif"]
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-background text-on-background font-body min-h-screen flex flex-col antialiased selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar -->
+<nav class="fixed top-0 w-full z-50 flex justify-between items-center px-6 py-4 bg-surface-dim/60 backdrop-blur-xl">
+<div class="text-2xl font-bold font-headline text-primary tracking-tight">
+            Sayac-54634
+        </div>
+<div class="hidden md:flex gap-8 items-center">
+<!-- Web Navigation mapped from BottomNavBar -->
+<a class="text-primary font-bold hover:bg-surface-container-high/50 hover:text-primary-container transition-all px-4 py-2 rounded-xl flex items-center gap-2" href="#">
+<span class="material-symbols-outlined" data-icon="add_circle" data-weight="fill" style="font-variation-settings: 'FILL' 1;">add_circle</span>
+                Sayac
+            </a>
+<a class="text-on-surface-variant hover:bg-surface-container-high/50 hover:text-primary-container transition-all px-4 py-2 rounded-xl flex items-center gap-2" href="#">
+<span class="material-symbols-outlined" data-icon="history">history</span>
+                Gecmis
+            </a>
+<a class="text-on-surface-variant hover:bg-surface-container-high/50 hover:text-primary-container transition-all px-4 py-2 rounded-xl flex items-center gap-2" href="#">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+                Ayarlar
+            </a>
+</div>
+<!-- Trailing Actions (Mobile fallback or extra web actions) -->
+<div class="flex gap-4 items-center md:hidden">
+<button class="text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined" data-icon="history">history</span>
+</button>
+<button class="text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+</button>
+</div>
+</nav>
+<!-- Main Content Canvas -->
+<main class="flex-grow flex items-center justify-center pt-24 pb-24 md:pb-8 px-4 sm:px-6">
+<!-- The Kinetic Void Central Instrument -->
+<div class="w-full max-w-2xl flex flex-col items-center">
+<!-- Central Display Surface -->
+<div class="w-full bg-surface-container rounded-xl flex flex-col items-center justify-center p-16 sm:p-24 relative overflow-hidden group">
+<!-- Subtle ambient glow behind the number -->
+<div class="absolute inset-0 bg-primary/5 opacity-0 group-hover:opacity-100 transition-opacity duration-700 pointer-events-none"></div>
+<!-- Display Number -->
+<div class="text-[6rem] sm:text-[8rem] font-headline font-bold text-primary leading-none tracking-tighter relative z-10" style="text-shadow: 0 4px 32px rgba(233, 69, 96, 0.2);">
+                    42
+                </div>
+<div class="text-on-surface-variant font-label text-sm uppercase tracking-widest mt-6 opacity-70 relative z-10">
+                    Mevcut Değer
+                </div>
+</div>
+<!-- Controls (Asymmetric Layout to match Editorial Guidelines) -->
+<div class="w-full mt-8 flex flex-row items-center justify-between sm:justify-center gap-4 sm:gap-6">
+<!-- Decrement -->
+<button class="flex-1 sm:flex-none flex items-center justify-center gap-2 bg-surface-container-high text-on-surface px-6 py-4 rounded-xl hover:bg-surface-bright active:scale-95 transition-all duration-200">
+<span class="material-symbols-outlined" data-icon="remove">remove</span>
+<span class="font-label font-semibold text-sm uppercase tracking-wider hidden sm:block">Azalt</span>
+</button>
+<!-- Reset (Secondary Action, styled minimally) -->
+<button class="flex-1 sm:flex-none flex flex-col items-center justify-center gap-1 text-on-surface-variant hover:text-on-surface px-4 py-4 rounded-xl active:scale-95 transition-all duration-200">
+<span class="material-symbols-outlined text-xl" data-icon="refresh">refresh</span>
+<span class="font-label text-[10px] uppercase tracking-widest opacity-80">Sifirla</span>
+</button>
+<!-- Increment (Primary Pulse Action) -->
+<button class="flex-1 sm:flex-none flex items-center justify-center gap-2 bg-gradient-to-br from-primary to-primary-container text-on-primary px-8 py-5 rounded-xl font-headline text-lg font-bold shadow-[0_0_32px_rgba(252,83,109,0.2)] hover:shadow-[0_0_48px_rgba(252,83,109,0.4)] hover:brightness-110 active:scale-95 transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-4 focus:ring-offset-background">
+<span class="material-symbols-outlined" data-icon="add" data-weight="fill" style="font-variation-settings: 'FILL' 1;">add</span>
+<span class="uppercase tracking-wide">Arttir</span>
+</button>
+</div>
+<!-- Secondary Data / Milestone Status -->
+<div class="mt-16 text-center w-full max-w-md mx-auto">
+<div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-surface-container-low text-secondary font-label text-sm">
+<span class="material-symbols-outlined text-sm" data-icon="check_circle">check_circle</span>
+                    Son Kilometre Taşı: 40'a Ulaşıldı
+                 </div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-3 bg-surface-dim/80 backdrop-blur-2xl rounded-t-2xl shadow-[0_-8px_32px_rgba(0,0,0,0.4)]">
+<a class="flex flex-col items-center justify-center bg-primary/10 text-primary rounded-xl px-5 py-2 active:scale-90 duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="add_circle" data-weight="fill" style="font-variation-settings: 'FILL' 1;">add_circle</span>
+<span class="font-body text-[11px] font-semibold uppercase tracking-widest mt-1">Sayac</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary-container px-5 py-2 transition-colors active:scale-90 duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="history">history</span>
+<span class="font-body text-[11px] font-semibold uppercase tracking-widest mt-1">Gecmis</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary-container px-5 py-2 transition-colors active:scale-90 duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span class="font-body text-[11px] font-semibold uppercase tracking-widest mt-1">Ayarlar</span>
+</a>
+</nav>
+</body></html>
